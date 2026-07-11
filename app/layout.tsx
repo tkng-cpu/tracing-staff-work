@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "vibe-stack-supabase",
-  description: "Next.js + Supabase starter",
+  title: "Tracing Staff Work",
+  description: "Daily task tracking with automatic carry-over reminders.",
 };
 
 export default function RootLayout({

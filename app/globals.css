@@ -1,1 +1,157 @@
 @import "tailwindcss";
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.45;
+}
+
+.primary-button,
+.secondary-button,
+.small-button,
+.danger-button,
+.nav-button {
+  display: inline-flex;
+  min-height: 2.25rem;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid transparent;
+  padding: 0.55rem 0.85rem;
+  font-size: 0.875rem;
+  font-weight: 700;
+  line-height: 1.1;
+  transition:
+    background-color 140ms ease,
+    border-color 140ms ease,
+    color 140ms ease;
+}
+
+.primary-button {
+  border-color: #1f5c53;
+  background: #1f5c53;
+  color: white;
+}
+
+.primary-button:hover {
+  background: #17483f;
+}
+
+.secondary-button,
+.nav-button {
+  border-color: #b9af9b;
+  background: #fffdf8;
+  color: #25231d;
+}
+
+.secondary-button:hover,
+.nav-button:hover,
+.small-button:hover {
+  border-color: #7d745f;
+}
+
+.nav-button-strong {
+  border-color: #1f5c53;
+  color: #1f5c53;
+}
+
+.small-button {
+  min-height: 2rem;
+  border-color: #cfc6b4;
+  background: #fffaf0;
+  color: #383429;
+  padding: 0.45rem 0.65rem;
+  font-size: 0.75rem;
+}
+
+.danger-button {
+  border-color: #c97a72;
+  background: #fff3f1;
+  color: #8b322e;
+}
+
+.danger-button:hover {
+  border-color: #8b322e;
+}
+
+.form-label {
+  display: grid;
+  gap: 0.4rem;
+  margin-top: 1rem;
+  color: #5f594b;
+  font-size: 0.875rem;
+  font-weight: 700;
+}
+
+.text-field {
+  width: 100%;
+  border: 1px solid #cfc6b4;
+  background: white;
+  color: #25231d;
+  padding: 0.7rem 0.75rem;
+  font-weight: 500;
+  outline: none;
+}
+
+.text-field:focus {
+  border-color: #1f5c53;
+  box-shadow: 0 0 0 3px rgba(31, 92, 83, 0.12);
+}
+
+.status-pill,
+.tag-pill {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid #cfc6b4;
+  padding: 0.25rem 0.5rem;
+  font-size: 0.75rem;
+  font-weight: 800;
+  text-transform: capitalize;
+}
+
+.status-pending {
+  border-color: #b8aa91;
+  background: #f6efe2;
+  color: #5b503b;
+}
+
+.status-in_progress {
+  border-color: #7194b8;
+  background: #edf5fb;
+  color: #244f78;
+}
+
+.status-complete {
+  border-color: #7aa16d;
+  background: #edf7e9;
+  color: #315f2d;
+}
+
+.status-incomplete {
+  border-color: #c77b5d;
+  background: #fff0e8;
+  color: #8a3e25;
+}
+
+.tag-pill {
+  background: #efe8d7;
+  color: #5f594b;
+}
+
+.tag-danger {
+  border-color: #c97a72;
+  background: #fff3f1;
+  color: #8b322e;
+}
